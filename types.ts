@@ -1,4 +1,3 @@
-
 export interface LexicalAnalysis {
   richness: number;
   description: string;
@@ -45,4 +44,10 @@ export enum LoadingState {
   ANALYZING,
   CREATING_STYLE,
   ADAPTING,
+}
+
+export interface AdData {
+    imageUrl: string;
+    link: string;
+    text: string;
 }
