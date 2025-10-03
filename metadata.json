@@ -1,0 +1,5 @@
+{
+  "name": "Agente de Estilo IA",
+  "description": "Una aplicación para análisis lingüístico forense, creación de estilos de escritura y adaptación de textos utilizando IA. Incluye un panel de administración para publicidad.",
+  "requestFramePermissions": []
+}
